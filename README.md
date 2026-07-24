@@ -4,7 +4,7 @@
 
 This library allows you to select elements in the drag area.
 
-[Demo](https://suimenkathemove.github.io/react-select-rectangle)
+[Demo](https://kato-yoshiharu.github.io/react-select-rectangle)
 
 ## Features
 
@@ -18,7 +18,7 @@ pnpm install react-select-rectangle
 
 ## Usage
 
-<https://github.com/suimenkathemove/react-select-rectangle/blob/main/src/components/react-select-rectangle/index.stories.tsx>
+<https://github.com/kato-yoshiharu/react-select-rectangle/blob/main/src/components/react-select-rectangle/index.stories.tsx>
 
 ## Running Locally
 
